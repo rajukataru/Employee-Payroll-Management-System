@@ -1,0 +1,11 @@
+EMPLOYEE PAYSLIP
+========================
+Employee: anil
+Department: ds
+Designation: anly
+Month: 2024-05
+Basic salary: Rs. 400000.00
+Allowances: Rs. 120000.00
+Deductions: Rs. 48000.00
+Gross salary: Rs. 520000.00
+Net salary: Rs. 472000.00
